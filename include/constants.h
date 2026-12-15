@@ -1,0 +1,21 @@
+#ifndef CONSTANTS_H
+#define CONSTANTS_H
+
+#include <stdint.h>
+
+#define ASCON_AEAD128_IV UINT64_C(0x00001000808c0001)
+
+#define ASCON_STATE_WORDS 5
+#define ASCON_STATE_SIZE 40
+
+#define ASCON_RATE 16
+#define ASCON_KEY_SIZE 16
+#define ASCON_NONCE_SIZE 16
+#define ASCON_TAG_SIZE 16
+
+#define ASCON_PA_ROUNDS 12
+#define ASCON_PB_ROUNDS 8
+
+extern const uint8_t ASCON_ROUND_CONSTANTS[12];
+
+#endif
