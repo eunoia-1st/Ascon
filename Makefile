@@ -10,7 +10,8 @@ SOURCES = src/main.c \
           src/associated_data.c \
           src/plaintext.c \
           src/finalization.c \
-          src/decryption.c
+          src/decryption.c \
+          src/kat.c \
 
 TARGET = ascon
 

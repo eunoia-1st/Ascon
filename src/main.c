@@ -11,6 +11,7 @@
 #include "finalization.h"
 #include "initialization.h"
 #include "plaintext.h"
+#include "kat.h"
 
 #define MAX_INPUT 4096
 
@@ -223,6 +224,7 @@ int main(void) {
         printf("====================================\n");
         printf("1. Encryption\n");
         printf("2. Decryption\n");
+        printf("3. Run Known Answer Test (KAT)\n");
         printf("0. Exit\n");
         printf("====================================\n");
 
@@ -234,6 +236,8 @@ int main(void) {
             encryption_menu();
         } else if (strcmp(choice, "2") == 0) {
             decryption_menu();
+        } else if (strcmp(choice, "3") == 0) {
+            ascon_run_kat();
         } else if (strcmp(choice, "0") == 0) {
             printf("\nProgram terminated.\n");
             break;
